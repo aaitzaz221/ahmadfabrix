@@ -3,103 +3,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmad Fabrix - Shop</title>
+<title>Shop - Ahmad Fabrix</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
-body{background:#fffaf8}
-header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;box-shadow:0 2px 10px #0001;position:sticky;top:0;z-index:10;flex-wrap:wrap}
-.logo{font-size:24px;font-weight:900;color:#4a0a2e}
-.logo span{color:#d61b60}
-nav a{margin:0 10px;text-decoration:none;color:#333;font-weight:700;font-size:15px}
-.cart-btn{background:#7a184a;color:#fff;padding:8px 18px;border-radius:25px;cursor:pointer;font-size:14px}
-h2.title{text-align:center;color:#7a184a;margin:25px 0 10px;font-size:26px}
-.products{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px;padding:15px 5%}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 15px #0001;text-align:center;padding-bottom:14px;border:1px solid #f0e0e8}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#211a1d;--maroon:#5c1a2e;--maroon2:#7a243e;--gold:#c6a15b;--cream:#faf6f1;--soft:#f3e9e2;--muted:#71666b;--line:#e8dcd4;--green:#1faa55}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--maroon);color:#f7e8d8;text-align:center;padding:8px 15px;font-size:13px;letter-spacing:.4px}
+header{background:#fffdfb;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;box-shadow:0 2px 18px rgba(60,30,40,.08);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:12px}
+.logo{font-family:Georgia,serif;font-size:29px;font-weight:700;color:var(--maroon);letter-spacing:.5px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:#453a3f;font-weight:600;font-size:15px;padding:4px 0}
+nav a:hover,nav a.active{color:var(--maroon);border-bottom:2px solid var(--gold)}
+.cart-btn,.login-btn{padding:9px 18px;border-radius:25px;cursor:pointer;font-weight:700;font-size:14px}
+.cart-btn{background:var(--maroon);color:#fff;border:none}
+.login-btn{border:1.5px solid var(--maroon);color:var(--maroon);background:#fff}
+.hero-mini{background:linear-gradient(135deg,#451222,#7a243e);color:#fff;text-align:center;padding:58px 20px}
+.hero-mini h1{font-family:Georgia,serif;font-size:42px;font-weight:600}
+.hero-mini p{color:#f0dcc8;margin-top:8px;font-size:17px}
+.footer{background:#1d1518;color:#d8c9c2;text-align:center;padding:28px 5%;margin-top:45px;font-size:14px;line-height:1.9}
+.footer b{color:#fff}
+.btn{display:inline-block;padding:14px 34px;border-radius:30px;font-weight:700;border:none;cursor:pointer;font-size:15px}
+.btn-gold{background:var(--gold);color:#2a1c10}
+.btn-outline{background:transparent;color:#fff;border:1.5px solid #fff}
+.btn-maroon{background:var(--maroon);color:#fff}
+@media(max-width:700px){.hero-mini h1{font-size:32px}nav{gap:14px}.logo{font-size:24px}}
+h2.title{text-align:center;font-family:Georgia,serif;color:var(--maroon);margin:38px 0 6px;font-size:34px;font-weight:600}
+p.subtitle{text-align:center;color:var(--muted);margin-bottom:10px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:22px 5%}
+.card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 20px rgba(80,40,50,.07);text-align:center;padding-bottom:18px;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(80,40,50,.14)}
 .card img{width:100%;height:360px;object-fit:cover;object-position:top center;display:block;cursor:zoom-in}
-.card h3{margin:10px 0 4px;font-size:15px;color:#333}
-.price{color:#d61b60;font-weight:800;margin:6px 0;font-size:15px}
-.btn{padding:6px 12px;border-radius:20px;border:1px solid #7a184a;background:#fff;color:#7a184a;cursor:pointer;font-size:12px;margin:3px}
-.btn-fill{background:#7a184a;color:#fff}
-/* Tasveer Badi Karne Wala Style */
-#imgModal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;padding:20px}
-#imgModal img{max-width:95%;max-height:95%;border-radius:12px;box-shadow:0 0 20px #fff3}
-#imgModal span{position:absolute;top:20px;right:30px;color:#fff;font-size:40px;cursor:pointer;font-weight:900}
-@media (max-width:768px){
-  .products{grid-template-columns:1fr 1fr !important;gap:10px;padding:10px 3%}
-  .card img{height:230px !important}
-}
+.card h3{margin:14px 0 2px;font-size:16px;color:var(--ink)}
+.price{color:var(--maroon);font-weight:800;margin:6px 0 10px;font-size:17px}
+.card .btn{padding:9px 16px;border-radius:22px;border:1.5px solid var(--maroon);background:#fff;color:var(--maroon);cursor:pointer;font-size:13px;font-weight:700;margin:3px}
+.card .btn:hover{background:var(--soft)}
+.card .btn-fill{background:var(--maroon);color:#fff}
+.card .btn-fill:hover{background:var(--maroon2)}
+#imgModal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(20,10,14,.9);z-index:9999;justify-content:center;align-items:center;padding:20px}
+#imgModal img{max-width:95%;max-height:95%;border-radius:12px}
+#imgModal span{position:absolute;top:18px;right:30px;color:#fff;font-size:42px;cursor:pointer;font-weight:900}
+@media(max-width:1000px){.products{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:768px){.products{grid-template-columns:1fr 1fr;gap:12px;padding:14px 3%}.card img{height:235px}h2.title{font-size:27px}}
 </style>
 </head>
 <body>
-
+<div class="topbar">Free Delivery All Over Pakistan &nbsp;|&nbsp; Cash On Delivery Available</div>
 <header>
 <div class="logo">Ahmad <span>Fabrix</span></div>
-<nav>
-<a href="index.html">Home</a>
-<a href="shop.html" style="color:#d61b60;border-bottom:2px solid #d61b60">Shop</a>
-<a href="about.html">About</a>
-<a href="delivery.html">Delivery</a>
-<a href="contact.html">Contact</a>
-</nav>
-<div class="cart-btn" onclick="openCart()">Cart 🛒 (<span id="cartCount">0</span>)</div>
+<nav><a href="index.html">Home</a><a href="shop.html" class="active">Shop</a><a href="about.html">About</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><a href="login.html" class="login-btn">Login</a><button class="cart-btn" onclick="openCart()">Cart (<span id="cartCount">0</span>)</button></div>
 </header>
-
-<h2 class="title">Our Complete Collection - 18 Premium Suits</h2>
-
+<h2 class="title">Our Complete Collection</h2>
+<p class="subtitle">18 Premium Suits &nbsp;|&nbsp; Free Delivery &nbsp;|&nbsp; Cash On Delivery</p>
 <div class="products" id="productList"></div>
-
-<div style="background:#0f0f2d;color:#fff;text-align:center;padding:15px;margin-top:20px;font-size:14px">Free Delivery | JazzCash/Easypaisa 03275213308 | WhatsApp 03275213308</div>
-
 <div id="imgModal" onclick="closeImg()">
 <span onclick="closeImg()">&times;</span>
-<img id="modalImg" src="">
+<img id="modalImg" src="" alt="Suit">
 </div>
-
+<div class="footer"><b>Ahmad Fabrix</b> &nbsp;|&nbsp; Rawalpindi, Pakistan<br>WhatsApp: 03275213308 &nbsp;|&nbsp; JazzCash / Easypaisa: 03275213308<br>Free Delivery All Over Pakistan &nbsp;|&nbsp; &copy; 2026 Ahmad Fabrix</div>
 <script>
 let products = [];
 for(let i=1;i<=18;i++){
-  products.push({id:i, name:`Premium Suit ${i}`, price:3250, img:`pic${i}.jpg`});
+  products.push({id:i, name:"Premium Suit "+i, price:3250, img:"pic"+i+".jpg"});
 }
 let cart = JSON.parse(localStorage.getItem('ahmadCart') || '[]');
-updateCartCount();
-
 function renderProducts(){
   let html = '';
   products.forEach(p=>{
-    html += `<div class="card">
-      <img src="${p.img}" onclick="openImg('${p.img}')" onerror="this.src='pic1.jpg'">
-      <h3>${p.name}</h3>
-      <div class="price">Rs. ${p.price}</div>
-      <button class="btn" onclick="addToCart(${p.id})">Add to Cart</button>
-      <button class="btn btn-fill" onclick="shopNow(${p.id})">Shop Now</button>
-    </div>`;
+    html += '<div class="card">'
+      + '<img src="'+p.img+'" onclick="openImg(\''+p.img+'\')" onerror="this.src=\'pic1.jpg\'" alt="'+p.name+'">'
+      + '<h3>'+p.name+'</h3>'
+      + '<div class="price">Rs. '+p.price.toLocaleString()+'</div>'
+      + '<button class="btn" onclick="addToCart('+p.id+')">Add to Cart</button>'
+      + '<button class="btn btn-fill" onclick="shopNow('+p.id+')">Shop Now</button>'
+      + '</div>';
   });
   document.getElementById('productList').innerHTML = html;
 }
 renderProducts();
-
+document.getElementById('cartCount').innerText = cart.length;
 function addToCart(id){
   let item = products.find(p=>p.id===id);
   cart.push(item);
   localStorage.setItem('ahmadCart', JSON.stringify(cart));
-  updateCartCount();
-  alert(item.name + " Cart me add ho gaya!");
-}
-function updateCartCount(){
   document.getElementById('cartCount').innerText = cart.length;
+  alert(item.name + " has been added to your cart!");
 }
 function shopNow(id){
   let item = products.find(p=>p.id===id);
-  let msg = `Assalam o Alaikum Ahmad Fabrix! Mujhe ${item.name} chahiye. Price Rs. ${item.price}.`;
-  window.open(`https://wa.me/923275213308?text=${encodeURIComponent(msg)}`, '_blank');
+  let msg = "Assalam-o-Alaikum Ahmad Fabrix! I want to order " + item.name + ". Price Rs. " + item.price + ".";
+  window.open("https://wa.me/923275213308?text=" + encodeURIComponent(msg), '_blank');
 }
 function openCart(){
-  if(cart.length===0){ alert("Cart khali hai! Pehle Add to Cart karein."); return; }
+  if(cart.length===0){ alert("Your cart is empty. Please add a suit first."); return; }
   let list = cart.map(c=>c.name).join('\n');
-  let total = cart.length * 3250;
-  if(confirm(list + "\n\nTotal: Rs. "+total+"\n\nWhatsApp par order bhejna hai?")){
-    let msg = `Order: \n${list}\nTotal Rs. ${total}`;
-    window.open(`https://wa.me/923275213308?text=${encodeURIComponent(msg)}`, '_blank');
+  let total = cart.reduce((sum,c)=>sum+c.price,0);
+  if(confirm(list + "\n\nTotal: Rs. " + total.toLocaleString() + "\n\nSend this order on WhatsApp?")){
+    let msg = "Assalam-o-Alaikum Ahmad Fabrix! I want to order:\n" + list + "\nTotal: Rs. " + total;
+    window.open("https://wa.me/923275213308?text=" + encodeURIComponent(msg), '_blank');
   }
 }
 function openImg(src){
@@ -110,6 +113,5 @@ function closeImg(){
   document.getElementById('imgModal').style.display = 'none';
 }
 </script>
-
 </body>
 </html>
