@@ -1,28 +1,66 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About - Ahmad Fabrix</title>
-<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial} body{background:#fff8f5}
-header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;box-shadow:0 2px 15px #0001;position:sticky;top:0;z-index:100}
-.logo{font-size:28px;font-weight:900;color:#8b2252}.logo span{color:#d81b60}
-nav{display:flex;gap:18px} nav a{text-decoration:none;color:#333;font-weight:600} nav a.active{color:#8b2252;border-bottom:2px solid #8b2252}
-.hero-mini{background:linear-gradient(135deg,#8b2252,#d81b60);color:white;text-align:center;padding:50px 20px}
-.box{max-width:900px;margin:30px auto;background:#fff;padding:35px;border-radius:20px;box-shadow:0 5px 20px #0001;line-height:1.9}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin:25px 0}
-.stat{background:#fff8f5;padding:20px;border-radius:15px;text-align:center;border:1px solid #f0d0d8}
-.stat h2{color:#8b2252;font-size:32px}
-.footer{background:#1a1a2e;color:white;text-align:center;padding:20px;margin-top:30px}
-</style></head><body>
-<header><div class="logo">Ahmad <span>Fabrix</span></div><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html" class="active">About</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a><a href="login.html">Login</a></nav></header>
-<div class="hero-mini"><h1>About Ahmad Fabrix</h1><p>راولپنڈی سے پورے پاکستان تک - معیار اور اعتماد کا نام</p></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Ahmad Fabrix</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#211a1d;--maroon:#5c1a2e;--maroon2:#7a243e;--gold:#c6a15b;--cream:#faf6f1;--soft:#f3e9e2;--muted:#71666b;--line:#e8dcd4;--green:#1faa55}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--maroon);color:#f7e8d8;text-align:center;padding:8px 15px;font-size:13px;letter-spacing:.4px}
+header{background:#fffdfb;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;box-shadow:0 2px 18px rgba(60,30,40,.08);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:12px}
+.logo{font-family:Georgia,serif;font-size:29px;font-weight:700;color:var(--maroon);letter-spacing:.5px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:#453a3f;font-weight:600;font-size:15px;padding:4px 0}
+nav a:hover,nav a.active{color:var(--maroon);border-bottom:2px solid var(--gold)}
+.cart-btn,.login-btn{padding:9px 18px;border-radius:25px;cursor:pointer;font-weight:700;font-size:14px}
+.cart-btn{background:var(--maroon);color:#fff;border:none}
+.login-btn{border:1.5px solid var(--maroon);color:var(--maroon);background:#fff}
+.hero-mini{background:linear-gradient(135deg,#451222,#7a243e);color:#fff;text-align:center;padding:58px 20px}
+.hero-mini h1{font-family:Georgia,serif;font-size:42px;font-weight:600}
+.hero-mini p{color:#f0dcc8;margin-top:8px;font-size:17px}
+.footer{background:#1d1518;color:#d8c9c2;text-align:center;padding:28px 5%;margin-top:45px;font-size:14px;line-height:1.9}
+.footer b{color:#fff}
+@media(max-width:700px){.hero-mini h1{font-size:32px}nav{gap:14px}.logo{font-size:24px}}
+.box{max-width:920px;margin:40px auto;background:#fff;padding:42px;border-radius:18px;border:1px solid var(--line);box-shadow:0 8px 28px rgba(80,40,50,.07);line-height:1.9}
+.box h2{font-family:Georgia,serif;color:var(--maroon);font-size:30px;margin-bottom:14px}
+.box h3{font-family:Georgia,serif;color:var(--maroon);font-size:24px;margin:26px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:30px 0}
+.stat{background:var(--soft);padding:24px 15px;border-radius:14px;text-align:center}
+.stat h2{color:var(--maroon);font-size:34px;margin:0}
+.stat p{color:var(--muted);font-size:14px}
+.promise p{margin:6px 0}
+@media(max-width:700px){.box{padding:28px 22px;margin:25px 4%}}
+</style>
+</head>
+<body>
+<div class="topbar">Free Delivery All Over Pakistan &nbsp;|&nbsp; Cash On Delivery Available</div>
+<header>
+<div class="logo">Ahmad <span>Fabrix</span></div>
+<nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html" class="active">About</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><a href="login.html" class="login-btn">Login</a><button class="cart-btn" onclick="location.href='shop.html'">Cart</button></div>
+</header>
+<div class="hero-mini"><h1>About Ahmad Fabrix</h1><p>From Rawalpindi to all of Pakistan, a name of quality and trust</p></div>
 <div class="box">
-<h2 style="color:#8b2252">ہماری کہانی</h2>
-<p>السلام علیکم! <b>Ahmad Fabrix</b> کا آغاز راولپنڈی سے ہوا۔ ہمارا مقصد تھا کہ ہر عورت کو برینڈ جیسا معیار کم قیمت میں ملے۔ آج الحمدللہ ہم <b>Lawn, Chiffon, Cotton, Karandi</b> کے ہزاروں سوٹ پورے پاکستان میں ڈیلیور کر چکے ہیں۔</p>
+<h2>Our Story</h2>
+<p>Assalam-o-Alaikum! <b>Ahmad Fabrix</b> began in Rawalpindi with one simple goal: every woman should get brand-like quality at a fair price. Today, Alhamdulillah, we have delivered thousands of <b>Lawn, Chiffon, Cotton and Karandi</b> suits all over Pakistan.</p>
 <div class="stats">
-<div class="stat"><h2>5000+</h2><p>خوش کسٹمرز</p></div>
-<div class="stat"><h2>18+</h2><p>پریمیم ڈیزائنز</p></div>
-<div class="stat"><h2>100%</h2><p>فری ڈیلیوری</p></div>
-<div class="stat"><h2>4.9★</h2><p>کسٹمر ریٹنگ</p></div>
+<div class="stat"><h2>5000+</h2><p>Happy Customers</p></div>
+<div class="stat"><h2>18+</h2><p>Premium Designs</p></div>
+<div class="stat"><h2>100%</h2><p>Free Delivery</p></div>
+<div class="stat"><h2>4.9★</h2><p>Customer Rating</p></div>
 </div>
-<h3 style="color:#8b2252;margin-top:20px">ہمارا وعدہ</h3>
-<p>✅ اصل تصویروں والے سوٹ<br>✅ رنگ اور کپڑے کی گارنٹی<br>✅ 7 دن میں واپسی<br>✅ WhatsApp پر 24/7 سپورٹ: <b>03275213308</b></p>
+<h3>Our Promise</h3>
+<div class="promise">
+<p>✅ Suits exactly like the pictures</p>
+<p>✅ Guaranteed colour and fabric quality</p>
+<p>✅ 7-day easy return</p>
+<p>✅ WhatsApp support 24/7: <b>03275213308</b></p>
 </div>
-<div class="footer">WhatsApp: 03275213308 | Ahmad Fabrix</div>
-</body></html>
+</div>
+<div class="footer"><b>Ahmad Fabrix</b> &nbsp;|&nbsp; Rawalpindi, Pakistan<br>WhatsApp: 03275213308 &nbsp;|&nbsp; JazzCash / Easypaisa: 03275213308<br>Free Delivery All Over Pakistan &nbsp;|&nbsp; &copy; 2026 Ahmad Fabrix</div>
+</body>
+</html>
