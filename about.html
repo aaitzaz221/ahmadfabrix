@@ -4,37 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About - Ahmad Fabrix</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--ink:#211a1d;--maroon:#5c1a2e;--maroon2:#7a243e;--gold:#c6a15b;--cream:#faf6f1;--soft:#f3e9e2;--muted:#71666b;--line:#e8dcd4;--green:#1faa55}
-body{font-family:'Segoe UI',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
-a{text-decoration:none;color:inherit}
-.topbar{background:var(--maroon);color:#f7e8d8;text-align:center;padding:8px 15px;font-size:13px;letter-spacing:.4px}
-header{background:#fffdfb;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;box-shadow:0 2px 18px rgba(60,30,40,.08);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:12px}
-.logo{font-family:Georgia,serif;font-size:29px;font-weight:700;color:var(--maroon);letter-spacing:.5px}
-.logo span{color:var(--gold)}
-nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-nav a{color:#453a3f;font-weight:600;font-size:15px;padding:4px 0}
-nav a:hover,nav a.active{color:var(--maroon);border-bottom:2px solid var(--gold)}
-.cart-btn,.login-btn{padding:9px 18px;border-radius:25px;cursor:pointer;font-weight:700;font-size:14px}
-.cart-btn{background:var(--maroon);color:#fff;border:none}
-.login-btn{border:1.5px solid var(--maroon);color:var(--maroon);background:#fff}
-.hero-mini{background:linear-gradient(135deg,#451222,#7a243e);color:#fff;text-align:center;padding:58px 20px}
-.hero-mini h1{font-family:Georgia,serif;font-size:42px;font-weight:600}
-.hero-mini p{color:#f0dcc8;margin-top:8px;font-size:17px}
-.footer{background:#1d1518;color:#d8c9c2;text-align:center;padding:28px 5%;margin-top:45px;font-size:14px;line-height:1.9}
-.footer b{color:#fff}
-@media(max-width:700px){.hero-mini h1{font-size:32px}nav{gap:14px}.logo{font-size:24px}}
-.box{max-width:920px;margin:40px auto;background:#fff;padding:42px;border-radius:18px;border:1px solid var(--line);box-shadow:0 8px 28px rgba(80,40,50,.07);line-height:1.9}
-.box h2{font-family:Georgia,serif;color:var(--maroon);font-size:30px;margin-bottom:14px}
-.box h3{font-family:Georgia,serif;color:var(--maroon);font-size:24px;margin:26px 0 10px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:30px 0}
-.stat{background:var(--soft);padding:24px 15px;border-radius:14px;text-align:center}
-.stat h2{color:var(--maroon);font-size:34px;margin:0}
-.stat p{color:var(--muted);font-size:14px}
-.promise p{margin:6px 0}
-@media(max-width:700px){.box{padding:28px 22px;margin:25px 4%}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="topbar">Free Delivery All Over Pakistan &nbsp;|&nbsp; Cash On Delivery Available</div>
@@ -43,24 +13,51 @@ nav a:hover,nav a.active{color:var(--maroon);border-bottom:2px solid var(--gold)
 <nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html" class="active">About</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a></nav>
 <div style="display:flex;gap:10px;align-items:center"><a href="login.html" class="login-btn">Login</a><button class="cart-btn" onclick="location.href='shop.html'">Cart</button></div>
 </header>
-<div class="hero-mini"><h1>About Ahmad Fabrix</h1><p>From Rawalpindi to all of Pakistan, a name of quality and trust</p></div>
-<div class="box">
-<h2>Our Story</h2>
-<p>Assalam-o-Alaikum! <b>Ahmad Fabrix</b> began in Rawalpindi with one simple goal: every woman should get brand-like quality at a fair price. Today, Alhamdulillah, we have delivered thousands of <b>Lawn, Chiffon, Cotton and Karandi</b> suits all over Pakistan.</p>
+
+<div class="hero-mini"><h1>About Ahmad Fabrix</h1><p>From Rawalpindi to all of Pakistan, a name of quality and trust</p><div class="line"></div></div>
+
+<div class="story">
+<div class="story-img reveal"></div>
+<div class="story-text reveal">
+<h2>Our Story</h2><div class="goldline" style="margin:0"></div>
+<p>Assalam-o-Alaikum! <b>Ahmad Fabrix</b> began in Rawalpindi with one simple goal: every woman should get brand-like quality at a fair price.</p>
+<p>Today, Alhamdulillah, we have delivered thousands of <b>Lawn, Chiffon, Cotton and Karandi</b> suits all over Pakistan, with free delivery and cash on delivery on every order.</p>
+<a href="shop.html" class="btn btn-emerald" style="margin-top:22px">See Our Collection</a>
+</div>
+</div>
+
+<div class="statsbar reveal">
 <div class="stats">
 <div class="stat"><h2>5000+</h2><p>Happy Customers</p></div>
 <div class="stat"><h2>18+</h2><p>Premium Designs</p></div>
 <div class="stat"><h2>100%</h2><p>Free Delivery</p></div>
 <div class="stat"><h2>4.9★</h2><p>Customer Rating</p></div>
 </div>
-<h3>Our Promise</h3>
-<div class="promise">
-<p>✅ Suits exactly like the pictures</p>
-<p>✅ Guaranteed colour and fabric quality</p>
-<p>✅ 7-day easy return</p>
-<p>✅ WhatsApp support 24/7: <b>03275213308</b></p>
+</div>
+
+<div class="section promise-grid">
+<h2 class="reveal">Our Promise</h2><div class="goldline"></div>
+<p class="sub reveal">What every Ahmad Fabrix customer can expect</p>
+<div class="grid4">
+<div class="card-box reveal"><div class="icon">👗</div><h4>Like The Pictures</h4><p>Suits exactly like the pictures</p></div>
+<div class="card-box reveal"><div class="icon">🎨</div><h4>Colour &amp; Fabric</h4><p>Guaranteed colour and fabric quality</p></div>
+<div class="card-box reveal"><div class="icon">↩️</div><h4>Easy Return</h4><p>7-day easy return</p></div>
+<div class="card-box reveal"><div class="icon">📲</div><h4>WhatsApp Support</h4><p>WhatsApp support 24/7: <b>03275213308</b></p></div>
 </div>
 </div>
-<div class="footer"><b>Ahmad Fabrix</b> &nbsp;|&nbsp; Rawalpindi, Pakistan<br>WhatsApp: 03275213308 &nbsp;|&nbsp; JazzCash / Easypaisa: 03275213308<br>Free Delivery All Over Pakistan &nbsp;|&nbsp; &copy; 2026 Ahmad Fabrix</div>
+
+<div class="footer">
+<div class="flogo">Ahmad <span>Fabrix</span></div>
+<p>Premium women's suits, delivered free all over Pakistan.</p>
+<p><a href="index.html">Home</a> &nbsp;|&nbsp; <a href="shop.html">Shop</a> &nbsp;|&nbsp; <a href="about.html">About</a> &nbsp;|&nbsp; <a href="delivery.html">Delivery</a> &nbsp;|&nbsp; <a href="contact.html">Contact</a></p>
+<p>Rawalpindi, Pakistan<br>WhatsApp: 03275213308 &nbsp;|&nbsp; JazzCash / Easypaisa: 03275213308</p>
+<p class="copy">Free Delivery All Over Pakistan &nbsp;|&nbsp; &copy; 2026 Ahmad Fabrix. All rights reserved.</p>
+</div>
+
+<script>
+let io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+
 </body>
 </html>
