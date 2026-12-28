@@ -1,35 +1,68 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Login - Ahmad Fabrix</title>
-<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial} body{background:#fff8f5}
-header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;box-shadow:0 2px 15px #0001}
-.logo{font-size:28px;font-weight:900;color:#8b2252}.logo span{color:#d81b60}
-nav{display:flex;gap:18px} nav a{text-decoration:none;color:#333;font-weight:600} nav a.active{color:#8b2252;border-bottom:2px solid #8b2252}
-.hero-mini{background:linear-gradient(135deg,#8b2252,#d81b60);color:white;text-align:center;padding:40px 20px}
-.box{max-width:420px;margin:30px auto;background:#fff;padding:35px;border-radius:20px;box-shadow:0 8px 25px #0001;text-align:center}
-.box input{width:100%;padding:14px;margin:10px 0;border:1px solid #ccc;border-radius:12px;box-sizing:border-box}
-.btn{width:100%;padding:14px;border:none;border-radius:30px;cursor:pointer;font-weight:800;font-size:16px;margin-top:10px}
-.btn-login{background:#8b2252;color:white} .btn-google{background:#fff;border:1px solid #ddd;color:#333;display:flex;align-items:center;justify-content:center;gap:10px}
-.footer{background:#1a1a2e;color:white;text-align:center;padding:20px;margin-top:30px}
-</style></head><body>
-<header><div class="logo">Ahmad <span>Fabrix</span></div><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a><a href="login.html" class="active">Login</a></nav></header>
-<div class="hero-mini"><h1>My Account</h1><p>ایک بار لاگ ان کریں، اگلی بار خود ہی لاگ ان رہیں گے</p></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Ahmad Fabrix</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#211a1d;--maroon:#5c1a2e;--maroon2:#7a243e;--gold:#c6a15b;--cream:#faf6f1;--soft:#f3e9e2;--muted:#71666b;--line:#e8dcd4;--green:#1faa55}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--maroon);color:#f7e8d8;text-align:center;padding:8px 15px;font-size:13px;letter-spacing:.4px}
+header{background:#fffdfb;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;box-shadow:0 2px 18px rgba(60,30,40,.08);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:12px}
+.logo{font-family:Georgia,serif;font-size:29px;font-weight:700;color:var(--maroon);letter-spacing:.5px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:#453a3f;font-weight:600;font-size:15px;padding:4px 0}
+nav a:hover,nav a.active{color:var(--maroon);border-bottom:2px solid var(--gold)}
+.cart-btn,.login-btn{padding:9px 18px;border-radius:25px;cursor:pointer;font-weight:700;font-size:14px}
+.cart-btn{background:var(--maroon);color:#fff;border:none}
+.login-btn{border:1.5px solid var(--maroon);color:var(--maroon);background:#fff}
+.hero-mini{background:linear-gradient(135deg,#451222,#7a243e);color:#fff;text-align:center;padding:58px 20px}
+.hero-mini h1{font-family:Georgia,serif;font-size:42px;font-weight:600}
+.hero-mini p{color:#f0dcc8;margin-top:8px;font-size:17px}
+.footer{background:#1d1518;color:#d8c9c2;text-align:center;padding:28px 5%;margin-top:45px;font-size:14px;line-height:1.9}
+.footer b{color:#fff}
+@media(max-width:700px){.hero-mini h1{font-size:32px}nav{gap:14px}.logo{font-size:24px}}
+.box{max-width:440px;margin:40px auto;background:#fff;padding:40px 36px;border-radius:18px;border:1px solid var(--line);box-shadow:0 10px 32px rgba(80,40,50,.09);text-align:center}
+.box h2{font-family:Georgia,serif;color:var(--maroon);font-size:28px}
+.box input{width:100%;padding:15px;margin:10px 0;border:1px solid #d9c8c0;border-radius:12px;font-size:15px;font-family:inherit;background:#fffdfb}
+.box input:focus{outline:2px solid var(--gold);border-color:transparent}
+.btn{width:100%;padding:15px;border:none;border-radius:30px;cursor:pointer;font-weight:800;font-size:16px;margin-top:12px}
+.btn-login{background:var(--maroon);color:#fff}
+.btn-google{background:#fff;border:1px solid #ddd;color:#333;display:flex;align-items:center;justify-content:center;gap:10px}
+.divider{margin:22px 0;color:#aaa}
+@media(max-width:600px){.box{margin:25px 4%;padding:32px 24px}}
+</style>
+</head>
+<body>
+<div class="topbar">Free Delivery All Over Pakistan &nbsp;|&nbsp; Cash On Delivery Available</div>
+<header>
+<div class="logo">Ahmad <span>Fabrix</span></div>
+<nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><a href="login.html" class="login-btn active">Login</a><button class="cart-btn" onclick="location.href='shop.html'">Cart</button></div>
+</header>
+<div class="hero-mini"><h1>My Account</h1><p>Login once, and you will stay logged in next time</p></div>
 <div class="box">
-<h2 style="color:#8b2252">Gmail سے Login</h2>
-<p id="welcomeText" style="margin:10px 0;color:#666">بس اپنا نام اور Gmail لکھیں</p>
-<input type="text" id="name" placeholder="آپ کا نام">
-<input type="email" id="email" placeholder="اپنا Gmail - example@gmail.com">
-<button class="btn btn-login" onclick="saveLogin()">Login کریں</button>
-<div style="margin:20px 0;color:#aaa">--- یا ---</div>
-<button class="btn btn-google" onclick="googleLogin()"><img src="https://www.svgrepo.com/show/475656/google-color.svg" width="20"> Gmail سے جاری رکھیں</button>
-<p id="status" style="margin-top:15px;color:green;font-weight:bold"></p>
-<button id="logoutBtn" style="display:none;margin-top:10px;background:none;border:none;color:red;cursor:pointer;font-weight:600" onclick="logout()">Logout کریں</button>
+<h2>Login with Gmail</h2>
+<p id="welcomeText" style="margin:10px 0;color:#71666b">Just write your name and Gmail</p>
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Gmail - example@gmail.com">
+<button class="btn btn-login" onclick="saveLogin()">Login</button>
+<div class="divider">- or -</div>
+<button class="btn btn-google" onclick="googleLogin()"><img src="https://www.svgrepo.com/show/475656/google-color.svg" width="20" alt="Google"> Continue with Gmail</button>
+<p id="status" style="margin-top:16px;color:#1faa55;font-weight:bold"></p>
+<button id="logoutBtn" style="display:none;margin-top:10px;background:none;border:none;color:#c0392b;cursor:pointer;font-weight:700" onclick="logout()">Logout</button>
 </div>
-<div class="footer">Ahmad Fabrix - WhatsApp 03275213308</div>
+<div class="footer"><b>Ahmad Fabrix</b> &nbsp;|&nbsp; Rawalpindi, Pakistan<br>WhatsApp: 03275213308 &nbsp;|&nbsp; JazzCash / Easypaisa: 03275213308<br>Free Delivery All Over Pakistan &nbsp;|&nbsp; &copy; 2026 Ahmad Fabrix</div>
 <script>
 let nInput=document.getElementById('name'), eInput=document.getElementById('email'), status=document.getElementById('status'), welcomeText=document.getElementById('welcomeText');
 let savedName=localStorage.getItem('af_name'), savedEmail=localStorage.getItem('af_email');
-if(savedName){welcomeText.innerHTML="خوش آمدید <b>"+savedName+"</b>!"; nInput.value=savedName; eInput.value=savedEmail; status.innerText="آپ لاگ ان ہیں: "+savedEmail; document.getElementById('logoutBtn').style.display="inline-block";}
-function saveLogin(){let name=nInput.value.trim(), email=eInput.value.trim(); if(name==""||email==""){alert("نام اور Gmail دونوں لکھیں");return;} if(!email.includes("@")){alert("صحیح Gmail لکھیں");return;} localStorage.setItem('af_name',name); localStorage.setItem('af_email',email); status.innerText="شکریہ "+name+"! لاگ ان ہو گیا۔"; document.getElementById('logoutBtn').style.display="inline-block"; setTimeout(()=>{window.location.href="shop.html";},1500);}
-function googleLogin(){let email=prompt("اپنا Gmail لکھیں:"); if(!email) return; let name=prompt("اپنا نام لکھیں:"); if(!name) return; localStorage.setItem('af_name',name); localStorage.setItem('af_email',email); status.innerText="Gmail سے لاگ ان: "+name; setTimeout(()=>{window.location.href="shop.html";},1000);}
-function logout(){localStorage.removeItem('af_name'); localStorage.removeItem('af_email'); status.innerText="لاگ آؤٹ ہو گئے"; nInput.value=""; eInput.value=""; document.getElementById('logoutBtn').style.display="none"; welcomeText.innerText="بس اپنا نام اور Gmail لکھیں";}
+if(savedName){welcomeText.innerHTML="Welcome back <b>"+savedName+"</b>!"; nInput.value=savedName; eInput.value=savedEmail; status.innerText="You are logged in: "+savedEmail; document.getElementById('logoutBtn').style.display="inline-block";}
+function saveLogin(){let name=nInput.value.trim(), email=eInput.value.trim(); if(name==""||email==""){alert("Please write both your name and Gmail.");return;} if(!email.includes("@")){alert("Please write a correct Gmail address.");return;} localStorage.setItem('af_name',name); localStorage.setItem('af_email',email); status.innerText="Thank you "+name+"! You are logged in."; document.getElementById('logoutBtn').style.display="inline-block"; setTimeout(()=>{window.location.href="shop.html";},1500);}
+function googleLogin(){let email=prompt("Write your Gmail:"); if(!email) return; let name=prompt("Write your name:"); if(!name) return; localStorage.setItem('af_name',name); localStorage.setItem('af_email',email); status.innerText="Logged in with Gmail: "+name; setTimeout(()=>{window.location.href="shop.html";},1000);}
+function logout(){localStorage.removeItem('af_name'); localStorage.removeItem('af_email'); status.innerText="You have been logged out."; nInput.value=""; eInput.value=""; document.getElementById('logoutBtn').style.display="none"; welcomeText.innerText="Just write your name and Gmail";}
 </script>
-</body></html>
+</body>
+</html>
